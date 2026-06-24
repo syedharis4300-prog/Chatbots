@@ -1,0 +1,14 @@
+# ============================================================
+#  Rule-Based AI Chatbot — Requirements
+# ============================================================
+#  This project uses ONLY Python standard-library modules.
+#  No third-party packages are required.
+#
+#  Standard-library modules used:
+#    - datetime  (date and time)
+#
+#  Python version: 3.8 or higher
+# ============================================================
+
+# No external dependencies — run straight away with:
+#   python chatbot.py
